@@ -11,5 +11,5 @@ The BOM for the project is shown below and the hyperlinks to the components are 
 
 
 # GUI Overview
-[[/images/gui_main.png|GUI Home | width=100]]
+[[/images/main_gui.png|GUI Home | width=100]]
 
