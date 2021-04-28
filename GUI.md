@@ -16,3 +16,6 @@ We made a shell script to avoid steps 3-5 by and converting it to an executable 
 
 6. The main window of the GUI will appear on the 7 inch touchscreen if successful.
 [[/images/main_gui.png|GUI Home | width=100]]
+
+One of the menu pages for the standard interface is shown below.
+[[/images/menu_gui.png|GUI Menu | width=100]]
