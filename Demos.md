@@ -1,5 +1,4 @@
 # GUI
-[[/demos/GUI_demo_final.mp4|GUI demo| width=100]]
-
+/Users/jordan/Desktop/GUI_demo_final.mp4
 
 # Pouring a Drink
