@@ -1,0 +1,1 @@
+[[/images/Electrical_setup.png|GUI Home | width=100]]
