@@ -7,6 +7,4 @@ The physical design was modified from https://github.com/sexycyborg/BarBot.
 
 
 
-# GUI Overview
-[[/images/main_gui.png|GUI Home | width=100]]
 
