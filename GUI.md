@@ -10,7 +10,7 @@ The customer requested that the labels of the two interfaces be swapped, so in *
 2. Place downloaded files into same directory on Raspberry Pi 4B
 3. Open Terminal 
 4. Navigate to proper directory with **cd /** command
-5. Type ** python guiMaker.py** and press enter
+5. Type **python guiMaker.py** and press enter
 
 We made a shell script to avoid steps 3-5 by and converting it to an executable script. Then, the GUI can be accessed with a double-click directly from the desktop. 
 
