@@ -14,7 +14,7 @@ The customer requested that the labels of the two interfaces be swapped, so in *
 
 We made a shell script to avoid steps 3-5 by and converting it to an executable script. Then, the GUI can be accessed with a double-click directly from the desktop. 
 
-6. The main window of the GUI will appear on the 7 inch touchscreen if successful.
+6. The main window of the GUI will appear on the 7 inch touchscreen if the files were downloaded and placed correctly.
 [[/images/main_gui.png|GUI Home | width=100]]
 
 One of the menu pages for the standard interface is shown below.
