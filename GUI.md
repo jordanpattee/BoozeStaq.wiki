@@ -1,6 +1,6 @@
 # GUI Overview
 The **guiMaker.py** file contains two user interfaces. The flowchart for the standard interface is shown below.
-[[/images/standard_interface_flowchart.png|GUI Home | width=100]]
+[[/images/standard_interface_flowchart.png|GUI flowchart | width=100]]
 
 The customer requested that the labels of the two interfaces be swapped, so in **guiMaker.py**, please swap the "text" attribute on lines 156-157 for the original design.
 
@@ -14,5 +14,5 @@ The customer requested that the labels of the two interfaces be swapped, so in *
 
 We made a shell script to avoid steps 3-5 by and converting it to an executable script. Then, the GUI can be accessed with a double-click directly from the desktop. 
 
-
-
+6. The main window of the GUI will appear on the 7 inch touchscreen if successful.
+[[/images/main_gui.png|GUI Home | width=100]]
