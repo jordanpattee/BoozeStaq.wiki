@@ -2,8 +2,7 @@
 
 [[/images/boozestaq_front.png|Front view of the BoozeStaq]]
 
-
-The physical design was modified from https://github.com/sexycyborg/BarBot.
+The physical design was modified from https://github.com/sexycyborg/BarBot. Please reference her work for a design that stands rather that sits on a countertop. The GUI for this project was made using Python3 and Tkinter with recipes obtained from theCocktailDB's free API.
 
 
 
